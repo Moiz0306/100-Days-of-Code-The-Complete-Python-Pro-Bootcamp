@@ -6,11 +6,13 @@ print(5/3)
 print(5//3)
 print(2**3)
 
-# PEMDAS
+# PEMDAS (but calculation goes from Left to Right)
 
 # ()
 # **
 # * OR /
 # + OR -
 
-print(3*(3+3)/3-3)
+print(3 * 3 + 3 / 3 - 3)
+
+print(3 * (3 + 3) / 3 - 3)

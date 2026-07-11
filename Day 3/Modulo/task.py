@@ -1,6 +1,6 @@
-number_to_check = int(input("Please enter a number you want to choose: "))
+checked_number = int(input("Which number to check? "))
 
-if number_to_check % 2 == 0:
+if checked_number % 2 == 0:
     print("Even")
 else:
     print("Odd")

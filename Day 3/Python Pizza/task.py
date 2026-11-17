@@ -4,7 +4,9 @@ pepperoni = input("Do you want pepperoni on your pizza? Y or N: ")
 extra_cheese = input("Do you want extra cheese? Y or N: ")
 
 # todo: work out how much they need to pay based on their size choice.
+
 bill = 0
+
 if size == "S":
     bill += 15
 elif size == "M":
@@ -12,7 +14,7 @@ elif size == "M":
 elif size == "L":
     bill += 25
 else:
-    print("You typed the wrong inputs.")
+    print("You have chosen an invalid size.")
 
 # todo: work out how much to add to their bill based on their pepperoni choice.
 if pepperoni == "Y":

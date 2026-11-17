@@ -1,7 +1,8 @@
-states_of_america = ["Delaware", "Pennsylvania", "New Jersey"]
+states_america = ["Delaware", "Pennsylvania", "New Jersey", "Texas"]
 
-states_of_america[1] = "Pennsylvania"
+states_america[3] = "Texas"
+# Code line above can change one the list
 
-states_of_america.extend(["Angelaland", "Jack Bauer Land"])
-
-print(states_of_america)
+states_america.extend(["Angeland", "Jack Bauer Land"])
+# .append adds something new at the end of the list and .extend adds more than one data
+print(states_america)

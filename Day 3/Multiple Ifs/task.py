@@ -23,3 +23,5 @@ if height >= 120:
     print(f"Your final bill is ${bill}")
 else:
     print("Sorry you have to grow taller before you can ride.")
+
+# Had done this on task 3 of day 3 in my own way.

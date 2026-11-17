@@ -1,4 +1,4 @@
-print("Welcome to the Band Name Generator.")
-town = input("Where did you grow up (town)?\n")
-pet = input("Name of your pet?\n")
-print("Your band name could be " + town + " " + pet)
+# Write your code below this line 👇
+print("Hello" + " Moiz")
+print("Hello" + " " "Moiz")
+print("Evening' " + "Moiz")

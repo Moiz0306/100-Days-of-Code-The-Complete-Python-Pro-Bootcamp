@@ -6,3 +6,5 @@ for score in student_scores:
         max_score = score
 
 print(max_score)
+
+# it starts with 0, is smaller than the score 150, 150 greater than 142,... this way it checks the entire list as in a loop until it finds it max score

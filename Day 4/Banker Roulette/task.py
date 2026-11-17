@@ -1,9 +1,9 @@
 import random
-friends = ["Alice", "Bob", "Charlie", "David", "Emanuel"]
+friends = ["Nero", "Leon", "Jorden", "Marth", "Shin"]
 
-# 1 Option
+# 1st option
 print(random.choice(friends))
 
-# 2nd Option
+# 2nd option (longer one)
 random_index = random.randint(0, 4)
 print(friends[random_index])

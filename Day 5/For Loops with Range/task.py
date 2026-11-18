@@ -1,6 +1,6 @@
 # Range Function with For Loop
 
-for number in range(1, 11, 3): #the 3 represents how much it jumps
+for number in range(1, 16, 3): #the 3 represents how much it jumps
     print(number)
 
 print("\n") #(just a gap between the previous and next example)

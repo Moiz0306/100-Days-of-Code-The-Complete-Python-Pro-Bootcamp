@@ -23,7 +23,7 @@ print(password)
 
 # Hard level
 password_list = []
-for char in range(0, nr_letters):
+for char in range(0, nr_letters):                        # char=character
     password_list.append(random.choice(letters))
 
 for char in range(0, nr_letters):

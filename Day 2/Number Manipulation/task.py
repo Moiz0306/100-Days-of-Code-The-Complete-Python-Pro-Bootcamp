@@ -1,7 +1,7 @@
 bmi = 84 / 1.65 ** 2
 print(bmi)
 
-print(int(bmi))     # doesn't round it, removes only all decimals
+print(int(bmi))     # it doesn't round it, it only removes all decimals
 
 print(round(bmi))
 

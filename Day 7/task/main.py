@@ -1,7 +1,7 @@
 import random
 
 # TODO-1: - Update the word list to use the 'word_list' from hangman_words.py
-import hangman_words   #also possible for "from hangman_words import word_list but random.choice(hangman_words.word_list) becomes random.choice(word_list)
+import hangman_words   #also possible for "from hangman_words import word_list" but random.choice(hangman_words.word_list) becomes random.choice(word_list)
 from hangman_art import stages, logo
 
 lives = 6

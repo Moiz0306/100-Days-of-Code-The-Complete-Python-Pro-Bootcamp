@@ -38,4 +38,3 @@ while should_continue:
     if restart == "no":
         should_continue = False
         print("Goodbye")
-

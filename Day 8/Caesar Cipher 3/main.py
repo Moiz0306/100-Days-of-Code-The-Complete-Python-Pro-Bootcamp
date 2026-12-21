@@ -17,7 +17,6 @@ def caesar(original_text, shift_amount, encode_or_decode):
         if letter not in alphabet:
             output_text += letter
         else:
-
             shifted_position = alphabet.index(letter) + shift_amount
             shifted_position %= len(alphabet)
             output_text += alphabet[shifted_position]
@@ -25,7 +24,6 @@ def caesar(original_text, shift_amount, encode_or_decode):
 
 
 # TODO-3: Can you figure out a way to restart the cipher program?
-
 should_continue = True
 
 while should_continue:
@@ -39,5 +37,5 @@ while should_continue:
     restart = input("Type 'yes' if you want to go again. Otherwise type 'no'.\n").lower()
     if restart == "no":
         should_continue = False
-        print("Goodbye!")
+        print("Goodbye")
 
